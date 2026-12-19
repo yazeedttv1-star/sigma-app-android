@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة سيجما — تحميل التطبيق</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; background:#0A2A6B; color:#fff;
+         display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px; }
+  .card { background:#fff; color:#10233f; border-radius:24px; padding:28px 22px; max-width:420px; width:100%;
+          text-align:center; box-shadow:0 20px 50px rgba(0,0,0,.35); }
+  img { width:112px; height:112px; border-radius:24px; display:block; margin:0 auto 14px; }
+  h1 { font-size:22px; margin:0 0 6px; }
+  .sub { color:#5b6b85; font-size:14px; margin:0 0 18px; line-height:1.7; }
+  .btn { display:block; background:#1565D8; color:#fff; text-decoration:none; font-weight:700; font-size:17px;
+         padding:16px; border-radius:16px; margin:14px 0 10px; }
+  .btn:active { background:#0d4fae; }
+  .meta { font-size:12.5px; color:#6b7a92; line-height:1.9; margin-top:12px; }
+  .note { background:#eef4ff; color:#23406e; border-radius:14px; padding:12px 14px; font-size:13px; line-height:1.8; margin-top:16px; }
+  code { font-size:11.5px; color:#6b7a92; word-break:break-all; }
+  #sha { display:block; max-width:100%; word-break:break-all; font-size:10.5px; line-height:1.6; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img src="icon.png" alt="منصة سيجما">
+    <h1>منصة سيجما</h1>
+    <p class="sub">تطبيق قسم الألعاب والمختبر من منصة سيجما.<br>بيدخل بنفس حسابك على المنصة، وكل نقاطك ونتائجك بتتحفظ في حسابك زي الموقع بالظبط.</p>
+    <a class="btn" href="sigma-app-v1.0.apk">تحميل التطبيق (APK)</a>
+    <div class="note">لو ظهرت رسالة «التثبيت محظور»، افتح إعدادات الجهاز واسمح بتثبيت التطبيقات من المتصفح أو مدير الملفات مرة واحدة.</div>
+    <div class="meta">
+      الإصدار: <span id="ver">1.0</span><br>
+      التطبيق بيحدّث نفسه تلقائيًا لما تنزل نسخة جديدة.<br>
+      <span id="sha"></span>
+    </div>
+  </div>
+<script>
+  fetch('version.json', {cache:'no-store'}).then(r => r.json()).then(function (v) {
+    document.getElementById('ver').textContent = v.versionName + ' (' + v.versionCode + ')';
+    document.querySelector('.btn').setAttribute('href', v.apkUrl.split('/').pop());
+    document.getElementById('sha').textContent = 'SHA-256: ' + v.sha256;
+  }).catch(function(){});
+</script>
+</body>
+</html>
