@@ -39,7 +39,7 @@
 <script>
   fetch('version.json', {cache:'no-store'}).then(r => r.json()).then(function (v) {
     document.getElementById('ver').textContent = v.versionName + ' (' + v.versionCode + ')';
-    document.querySelector('.btn').setAttribute('href', v.apkUrl.split('/').pop());
+    document.querySelector('.btn').setAttribute('href', v.apkUrl);
     document.getElementById('sha').textContent = 'SHA-256: ' + v.sha256;
   }).catch(function(){});
 </script>
