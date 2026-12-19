@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://yazeedttv1-star.github.io/sigma-app-android/sigma-app-v1.0.apk",
-  "sha256": "e58eac0eb133072c60515e1ea7194b59ca49c7e16d5212ffb6db483a66fe46e7",
-  "sizeText": "0.3 MB",
-  "notes": "أول نسخة من تطبيق منصة سيجما — قسم الألعاب والمختبر.",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/yazeedttv1-star/sigma-app-android/releases/download/v1.1/sigma-app-v1.1.6.apk",
+  "sha256": "905f5644de410138c2682864c69a554a3b5fbc7cf979bb4aa2fae8c14c422816",
+  "sizeText": "0.2 MB",
+  "notes": "شيلنا الشريط العلوي — المنصة بقت على الشاشة كلها. الأيقونة بقت كاملة والنص ظاهر. فحص التحديث لسه بيشتغل عند الفتح، والتحقق اليدوي من ضغطة طويلة على أيقونة التطبيق.",
   "publishedAt": "2026-12-19"
 }
